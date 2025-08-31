@@ -13,7 +13,7 @@ async def main():
 
     llm = ChatGoogleGenerativeAI(
     model="gemini-1.5-flash",
-    api_key="AIzaSyCKe9J2cwEzVnsp-MNU-xJxf255_hWAVzE",  # Make sure key is set
+    api_key="add api key",  # Make sure key is set
     temperature=0,
     )
 
