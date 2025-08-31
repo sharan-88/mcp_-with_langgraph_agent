@@ -1,0 +1,9 @@
+
+dotenv
+langgraph
+langchain-core
+langchain-community
+langchain-mcp-adopters
+pypdf
+langchain-text-splitters
+langchain-chroma 
